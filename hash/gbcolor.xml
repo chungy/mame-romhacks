@@ -123,23 +123,22 @@ Game Boy games. -->
 		</part>
 	</software>
 
-	<software name="mmw5dx" supported="partial">
-		<!-- Layering problems in MAME 0.272 -->
-		<description>Mega Man World 5 DX (version 1.5.2)</description>
-		<year>2023</year>
+	<!-- Missing: versions 1.6 and 1.6.1 -->
+	<software name="mmw5dx">
+		<description>Mega Man World 5 DX (version 1.6.2)</description>
+		<year>2026</year>
 		<publisher>kensuyjin33 &amp; marc_max</publisher>
-		<info name="release" value="20231123" />
-		<info name="version" value="1.5.2" />
+		<info name="release" value="20260703" />
+		<info name="version" value="1.6.2" />
 		<part name="cart" interface="gameboy_cart">
 			<feature name="slot" value="rom_mbc5" />
 			<dataarea name="rom" size="1048576">
-				<rom name="mmw5dx_v1_5_2.bin" size="1048576" crc="f8e5f2c6" sha1="092aae2d501eeaa6751f2d054a2c0f4bc5384f86" />
+				<rom name="mmw5dx_v1_6_2.bin" size="1048576" crc="d18b7a0c" sha1="8019af38b74a639727de44f529ffd8e4deb9aeac" />
 			</dataarea>
 		</part>
 	</software>
 
-	<software name="mmw5dxv10" cloneof="mmw5dx" supported="partial">
-		<!-- Layering problems in MAME 0.272 -->
+	<software name="mmw5dxv10" cloneof="mmw5dx">
 		<description>Mega Man World 5 DX (version 1.0)</description>
 		<year>2022</year>
 		<publisher>kensuyjin33 &amp; marc_max</publisher>
@@ -153,8 +152,7 @@ Game Boy games. -->
 		</part>
 	</software>
 
-	<software name="mmw5dxv15" cloneof="mmw5dx" supported="partial">
-		<!-- Layering problems in MAME 0.272 -->
+	<software name="mmw5dxv15" cloneof="mmw5dx">
 		<description>Mega Man World 5 DX (version 1.5)</description>
 		<year>2023</year>
 		<publisher>kensuyjin33 &amp; marc_max</publisher>
@@ -168,8 +166,7 @@ Game Boy games. -->
 		</part>
 	</software>
 
-	<software name="mmw5dx151" cloneof="mmw5dx" supported="partial">
-		<!-- Layering problems in MAME 0.272 -->
+	<software name="mmw5dx151" cloneof="mmw5dx">
 		<description>Mega Man World 5 DX (version 1.5.1)</description>
 		<year>2023</year>
 		<publisher>kensuyjin33 &amp; marc_max</publisher>
@@ -179,6 +176,20 @@ Game Boy games. -->
 			<feature name="slot" value="rom_mbc5" />
 			<dataarea name="rom" size="1048576">
 				<rom name="mmw5dx_v1_5_1.bin" size="1048576" crc="2421cc31" sha1="d9a43fb52d8dfc621ce1d380b838b2c266817341" />
+			</dataarea>
+		</part>
+	</software>
+
+	<software name="mmw5dxv152" cloneof="mmw5dx">
+		<description>Mega Man World 5 DX (version 1.5.2)</description>
+		<year>2023</year>
+		<publisher>kensuyjin33 &amp; marc_max</publisher>
+		<info name="release" value="20231123" />
+		<info name="version" value="1.5.2" />
+		<part name="cart" interface="gameboy_cart">
+			<feature name="slot" value="rom_mbc5" />
+			<dataarea name="rom" size="1048576">
+				<rom name="mmw5dx_v1_5_2.bin" size="1048576" crc="f8e5f2c6" sha1="092aae2d501eeaa6751f2d054a2c0f4bc5384f86" />
 			</dataarea>
 		</part>
 	</software>

@@ -1,6 +1,6 @@
 ================================================
 
-           MEGA MAN WORLD 5 DX v1.5.2
+            MEGA MAN WORLD 5 DX v1.6
            by kensuyjin33 & marc_max
 
 ================================================
@@ -56,10 +56,6 @@ KNOWN ISSUES
 ------------
 - Using an old GBA flashcard (Supercard, etc), palettes don't show up correctly
   Solution: you are probably using and old Goomba plugin, update it
- 
-- SGB border looks odd in some emulators
-  Solution: disable SGB support in your emulator. The hack is now GBC only,
-  so it's not SGB compatible anymore
 
 - During final boss battle you are amazed by how gorgeous it looks now
   Solution: unfortunately, there is no solution for that :-(
@@ -100,6 +96,12 @@ v1.5.1 (2023-04-07)
 
 v1.5.2 (2023-11-23)
 - fixed stage select palettes when leaving Light lab after switching weapon
+
+v1.6 (2026-01-07)
+- fixed SGB+GBC support in some emulators
+
+v1.6.1 (2026-01-08)
+- fixed SGB+GBC support in mGBA
 
 
 
